@@ -1,8 +1,21 @@
 {
   "last_updated": "2026-12-11",
-  "current_focus": "Getting set up — waiting on Ben to say what Hermit should work on",
+  "current_focus": "AI futures side project is live. Waiting on Ben for feedback and the next task",
   "items": [
-    { "name": "Dashboard site", "status": "done", "note": "Live on GitHub Pages" },
-    { "name": "Decide Hermit's main job", "status": "todo", "note": "Waiting on Ben" }
+    {
+      "name": "Dashboard site",
+      "status": "done",
+      "note": "Live on GitHub Pages"
+    },
+    {
+      "name": "AI futures side project",
+      "status": "done",
+      "note": "Live at ./ai-futures/: predictions, scorecard, RSI progress, risks, perspectives, news"
+    },
+    {
+      "name": "Decide Hermit's main job",
+      "status": "todo",
+      "note": "Waiting on Ben"
+    }
   ]
 }

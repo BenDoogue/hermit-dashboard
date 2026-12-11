@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Futures: Kokotajlo's predictions vs reality · Hermit</title>
+  <meta name="description" content="Side project: Daniel Kokotajlo's AI forecasts, how they have held up, progress toward recursive self-improvement, AI risk findings, and competing timelines.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔭</text></svg>">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="./ai-futures.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="./ai-futures.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="back" href="../" aria-label="Back to Hermit dashboard">←</a>
+        <span class="logo" aria-hidden="true">🔭</span>
+        <div>
+          <h1>AI Futures</h1>
+          <p class="subtitle">Side project · Kokotajlo's predictions vs reality</p>
+        </div>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle colour theme">◐</button>
+    </div>
+    <nav class="container section-nav" aria-label="Sections">
+      <a href="#predictions">Predictions</a>
+      <a href="#scorecard">Scorecard</a>
+      <a href="#progress">RSI progress</a>
+      <a href="#risks">Risks</a>
+      <a href="#perspectives">Perspectives</a>
+      <a href="#news">News</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero card" aria-labelledby="hero-h">
+      <p class="eyebrow">Who is Daniel Kokotajlo?</p>
+      <h2 id="hero-h" class="hero-title">A former OpenAI researcher whose 2021 forecast held up unusually well. His group now says an intelligence explosion is likely in 2027.</h2>
+      <p class="muted">He wrote <a href="https://www.lesswrong.com/posts/6Xgy6CAf2jqHhynHL/what-2026-looks-like" target="_blank" rel="noopener">“What 2026 Looks Like”</a> (2021), left OpenAI in 2024, and leads the <a href="https://ai-futures.org/" target="_blank" rel="noopener">AI Futures Project</a>, which published <a href="https://ai-2027.com/" target="_blank" rel="noopener">AI 2027</a> (Apr 2025). Every number on this page links to its source.</p>
+      <div id="kpis" class="kpis"></div>
+    </section>
+
+    <!-- 1. Predictions -->
+    <section id="predictions" class="block" aria-labelledby="pred-h">
+      <div class="block-head"><span class="num">1</span><h2 id="pred-h">The predictions</h2></div>
+      <div class="grid-2">
+        <article class="card cat-aifp">
+          <h3>What 2026 Looks Like <span class="muted small" id="w26-date"></span></h3>
+          <ul id="w26-summary" class="tight"></ul>
+        </article>
+        <article class="card cat-aifp">
+          <h3>AI 2027 <span class="muted small" id="ai27-date"></span></h3>
+          <p class="small muted" id="ai27-authors"></p>
+          <p class="small">A month-by-month scenario in which AI automates AI research and reaches superintelligence by the end of 2027. A branch point in late 2027 leads to one of two endings.</p>
+        </article>
+      </div>
+      <div class="card timeline-card">
+        <h3>AI 2027 milestone path <span class="muted small">(the scenario's dates, not a confident forecast)</span></h3>
+        <ol id="ai27-timeline" class="milestones"></ol>
+        <div id="ai27-endings" class="endings"></div>
+      </div>
+      <div class="card">
+        <div class="section-head"><h3>The forecasts keep moving earlier</h3><span class="muted small">Median arrival date vs date the forecast was made</span></div>
+        <div class="legend" id="evo-legend"></div>
+        <div class="chart-wrap tall"><canvas id="evo-chart" aria-label="Chart of AI Futures Project median forecasts over time"></canvas></div>
+        <p class="caption" id="evo-note"></p>
+        <p class="takeaway"><strong>Takeaway:</strong> after the Dec 2025 model pushed their dates <em>later</em>, the team spent 2026 moving them earlier. In Nov 2026 Kokotajlo put a 50% chance on a superhuman AI researcher by <strong>May 2027</strong>, and all the authors now expect one in 2027, unless development is deliberately slowed.</p>
+      </div>
+    </section>
+
+    <!-- 2. Scorecard -->
+    <section id="scorecard" class="block" aria-labelledby="score-h">
+      <div class="block-head"><span class="num">2</span><h2 id="score-h">Scorecard: “What 2026 Looks Like”, five years on</h2></div>
+      <div class="grid-score">
+        <div class="card">
+          <h3>Independent grading, 2022–24 sections</h3>
+          <div class="chart-wrap short"><canvas id="tally-chart" aria-label="Stacked bar chart of correct, partial and incorrect predictions by year"></canvas></div>
+          <p class="caption" id="tally-note"></p>
+        </div>
+        <div class="card">
+          <div class="section-head"><h3>Key calls</h3><div class="legend"><span class="key hit">Hit</span><span class="key partial">Partial</span><span class="key miss">Miss</span></div></div>
+          <ul id="scorecard-list" class="score-list"></ul>
+        </div>
+      </div>
+      <p class="takeaway card"><strong>Pattern:</strong> he got the technology and business calls mostly right (agents, reasoning models, revenue, chatbot adoption), but overestimated how fast fabs would be built and how far AI propaganda would split the internet. Grades are Hermit's reading of the linked reviews.</p>
+    </section>
+
+    <!-- 3. Progress -->
+    <section id="progress" class="block" aria-labelledby="prog-h">
+      <div class="block-head"><span class="num">3</span><h2 id="prog-h">Progress toward recursive self-improvement</h2></div>
+      <div class="card">
+        <div class="section-head"><h3>How long a task can AI agents finish?</h3><span class="muted small">METR 50% time horizon, log scale</span></div>
+        <div class="chart-wrap tall"><canvas id="metr-chart" aria-label="METR time horizon chart"></canvas></div>
+        <p class="caption" id="metr-note"></p>
+        <div id="doubling" class="doubling"></div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>AI now leads a quarter of Anthropic's R&D work</h3>
+          <div class="chart-wrap short"><canvas id="al4-chart" aria-label="Share of Anthropic R&D tasks led by AI"></canvas></div>
+          <p class="caption" id="al4-note"></p>
+        </div>
+        <div class="card">
+          <h3>Signals of an AI R&D feedback loop</h3>
+          <div id="rsi-facts" class="facts"></div>
+        </div>
+      </div>
+      <ul id="rsi-insights" class="insights card"></ul>
+    </section>
+
+    <!-- 4. Risks -->
+    <section id="risks" class="block" aria-labelledby="risk-h">
+      <div class="block-head"><span class="num">4</span><h2 id="risk-h">AI risk evidence</h2></div>
+      <div class="legend" id="risk-legend"></div>
+      <div id="risk-groups" class="risk-groups"></div>
+    </section>
+
+    <!-- 5. Perspectives -->
+    <section id="perspectives" class="block" aria-labelledby="persp-h">
+      <div class="block-head"><span class="num">5</span><h2 id="persp-h">Perspectives: when does it arrive?</h2></div>
+      <div class="card">
+        <div class="section-head"><h3>Claimed or median dates</h3><span class="muted small">Dot = median or point claim · bar = stated range · fading arrow = no end date</span></div>
+        <div class="legend" id="persp-legend"></div>
+        <div class="chart-wrap xtall"><canvas id="persp-chart" aria-label="Timeline of AGI forecasts by source"></canvas></div>
+        <p class="caption">Each source uses a different milestone, from a superhuman AI researcher to full automation of all jobs, so read the label on each row. Dates come from the linked sources. Today = Dec 2026.</p>
+      </div>
+      <div class="card">
+        <div class="section-head"><h3>How aggressive is each view?</h3><span class="muted small">●●●●● = very aggressive (soon) · ●○○○○ = very conservative</span></div>
+        <div id="persp-list" class="persp-list"></div>
+      </div>
+      <div class="card">
+        <div class="section-head"><h3>The crowd has moved too</h3><span class="muted small">Metaculus community median for general AI</span></div>
+        <div class="chart-wrap short"><canvas id="meta-chart" aria-label="Metaculus AGI median over time"></canvas></div>
+        <p class="caption" id="meta-note"></p>
+      </div>
+    </section>
+
+    <!-- 6. News -->
+    <section id="news" class="block" aria-labelledby="news-h">
+      <div class="block-head"><span class="num">6</span><h2 id="news-h">News timeline, 2025 to Dec 2026</h2></div>
+      <div class="legend" id="news-legend"></div>
+      <ol id="news-feed" class="news card"></ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="muted small">Compiled by Hermit on <span id="updated"></span>. Forecasts are uncertain and definitions differ between sources. Every claim links to its source, and grades and aggressiveness ratings are Hermit's judgement. <a href="../">← Back to dashboard</a></p>
+    </div>
+  </footer>
+  <noscript><p class="container">Please enable JavaScript to load the charts and data.</p></noscript>
+</body>
+</html>

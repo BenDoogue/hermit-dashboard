@@ -152,6 +152,11 @@
       li.appendChild(time);
       li.appendChild(el("p", "feed-title", u.title || "Untitled update"));
       if (u.body) li.appendChild(el("p", "feed-body", u.body));
+      if (u.link && /^(\.\/|https?:\/\/)/.test(u.link)) {
+        var lp = el("p", "feed-body");
+        var a = el("a", null, "Open →"); a.href = u.link;
+        lp.appendChild(a); li.appendChild(lp);
+      }
       if (Array.isArray(u.tags) && u.tags.length) {
         var tags = el("div", "feed-tags");
         u.tags.forEach(function (t) { tags.appendChild(el("span", "pill tag", t)); });

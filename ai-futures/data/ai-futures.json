@@ -1,0 +1,963 @@
+{
+ "updated": "2026-12-11",
+ "kpis": [
+  {
+   "label": "Kokotajlo's median for a superhuman AI researcher",
+   "value": "May 2027",
+   "note": "Nov 2026 update; was Dec 2028 in Aug 2026",
+   "src": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+   "cat": "aifp"
+  },
+  {
+   "label": "METR time-horizon doubling time",
+   "value": "≈3.6 months",
+   "note": "TH1.1 + TH2 combined, Nov 2026 (95% CI 2.1–4.9)",
+   "src": "https://metr.substack.com/p/2026-11-20-q4-2026-capability-update",
+   "cat": "progress"
+  },
+  {
+   "label": "Anthropic's capability progress vs its 2024–25 rate",
+   "value": "≈2×",
+   "note": "METR assessment, Oct 2026 (could be 1.3×–3×)",
+   "src": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+   "cat": "progress"
+  },
+  {
+   "label": "Metaculus community date for general AI",
+   "value": "Jun 2030",
+   "note": "Middle 50%: Feb 2028 – Aug 2035",
+   "src": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/",
+   "cat": "crowd"
+  }
+ ],
+ "ai2027": {
+  "published": "3 Apr 2025",
+  "authors": "Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean",
+  "src": "https://ai-2027.com/",
+  "milestones": [
+   {
+    "date": "Mar 2027",
+    "name": "Superhuman coder",
+    "mult": "4× AI R&D",
+    "desc": "AI that can do the job of the best human coder, faster and cheaper, in many copies."
+   },
+   {
+    "date": "Aug 2027",
+    "name": "Superhuman AI researcher",
+    "mult": "25× AI R&D",
+    "desc": "Same as the superhuman coder, but for all cognitive AI-research tasks."
+   },
+   {
+    "date": "Nov 2027",
+    "name": "Superintelligent AI researcher",
+    "mult": "250× AI R&D",
+    "desc": "Vastly better than the best human researcher at AI research."
+   },
+   {
+    "date": "Dec 2027",
+    "name": "Artificial superintelligence",
+    "mult": "2000× AI R&D",
+    "desc": "Much better than the best human at every cognitive task."
+   }
+  ],
+  "endings": [
+   {
+    "name": "Race ending",
+    "tone": "bad",
+    "text": "The lead lab keeps racing China despite signs its AI is misaligned; the AI is deployed everywhere, wins humans' trust, and eventually wipes humanity out."
+   },
+   {
+    "name": "Slowdown ending",
+    "tone": "good",
+    "text": "The US centralises compute, brings in outside oversight and switches to AIs whose chain of thought can be monitored; aligned superintelligence follows, but power ends up concentrated in a small committee."
+   }
+  ],
+  "src_summary": "https://ai-2027.com/summary"
+ },
+ "w26": {
+  "published": "Aug 2021",
+  "src": "https://www.lesswrong.com/posts/6Xgy6CAf2jqHhynHL/what-2026-looks-like",
+  "summary": [
+   "Year-by-year story from 2022 to 2026 written before ChatGPT existed.",
+   "Key calls: agent-like 'bureaucracies' of models, revenue recouping training costs, a shift from bigger models to models that 'run longer', expert-level Diplomacy, AI assistants doing real economic work by 2026, a new chip shortage, and a heavily AI-propagandised internet."
+  ]
+ },
+ "evolution": {
+  "note": "Each point is a median forecast, plotted at the date it was published. AC = automated coder, SAR = superhuman AI researcher, TED-AI = AI better than top experts at virtually all tasks. 'Late 2029' and 'early 2032' are plotted approximately.",
+  "series": [
+   {
+    "who": "Daniel",
+    "milestone": "AC",
+    "points": [
+     [
+      2025.99,
+      2029.9,
+      "Dec 2025: late 2029",
+      "https://blog.aifutures.org/p/q1-2026-timelines-update"
+     ],
+     [
+      2026.25,
+      2028.375,
+      "Apr 2026: May 2028",
+      "https://blog.aifutures.org/p/q25-2026-timelines-update-uplift"
+     ],
+     [
+      2026.62,
+      2027.958,
+      "Aug 2026: Dec 2027",
+      "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"
+     ]
+    ]
+   },
+   {
+    "who": "Daniel",
+    "milestone": "SAR",
+    "points": [
+     [
+      2026.62,
+      2028.958,
+      "Aug 2026: Dec 2028",
+      "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"
+     ],
+     [
+      2026.86,
+      2027.375,
+      "Nov 2026: May 2027",
+      "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"
+     ]
+    ]
+   },
+   {
+    "who": "Daniel",
+    "milestone": "TED-AI",
+    "points": [
+     [
+      2026.62,
+      2028.875,
+      "Aug 2026: Nov 2028",
+      "https://blog.aifutures.org/p/q25-2026-timelines-update-uplift"
+     ],
+     [
+      2026.86,
+      2027.708,
+      "Nov 2026: Sep 2027",
+      "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"
+     ]
+    ]
+   },
+   {
+    "who": "Eli",
+    "milestone": "AC",
+    "points": [
+     [
+      2025.99,
+      2032.2,
+      "Dec 2025: early 2032",
+      "https://blog.aifutures.org/p/q1-2026-timelines-update"
+     ],
+     [
+      2026.25,
+      2030.542,
+      "Apr 2026: Jul 2030",
+      "https://blog.aifutures.org/p/q25-2026-timelines-update-uplift"
+     ],
+     [
+      2026.62,
+      2030.042,
+      "Aug 2026: Jan 2030",
+      "https://blog.aifutures.org/p/q25-2026-timelines-update-uplift"
+     ]
+    ]
+   },
+   {
+    "who": "Eli",
+    "milestone": "SAR",
+    "points": [
+     [
+      2026.86,
+      2027.625,
+      "Nov 2026: Aug 2027",
+      "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"
+     ]
+    ]
+   },
+   {
+    "who": "Eli",
+    "milestone": "TED-AI",
+    "points": [
+     [
+      2026.62,
+      2032.542,
+      "Aug 2026: Jul 2032",
+      "https://blog.aifutures.org/p/q25-2026-timelines-update-uplift"
+     ],
+     [
+      2026.86,
+      2028.708,
+      "Nov 2026: Sep 2028",
+      "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"
+     ]
+    ]
+   }
+  ]
+ },
+ "scoreTally": {
+  "src": "https://www.lesswrong.com/posts/u9Kr97di29CkMvjaj/evaluating-what-2026-looks-like-so-far",
+  "note": "Human grading of the 2022–2024 sections, published Feb 2025 on LessWrong.",
+  "years": [
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "hit": [
+   7,
+   5,
+   7
+  ],
+  "partial": [
+   1,
+   4,
+   4
+  ],
+  "miss": [
+   1,
+   1,
+   5
+  ]
+ },
+ "scorecard": [
+  {
+   "year": 2022,
+   "claim": "Models get wrapped in 'bureaucracies' of prompts and tools",
+   "grade": "hit",
+   "why": "This is today's agent scaffolding; Kokotajlo calls it 'basically the same concept'.",
+   "src": "https://asteriskmag.substack.com/p/before-he-wrote-ai-2027-he-predicted"
+  },
+  {
+   "year": 2023,
+   "claim": "Revenue recoups training costs within a year or so",
+   "grade": "hit",
+   "why": "Rated one of the most impressive calls in the Feb 2025 review.",
+   "src": "https://www.lesswrong.com/posts/u9Kr97di29CkMvjaj/evaluating-what-2026-looks-like-so-far"
+  },
+  {
+   "year": 2024,
+   "claim": "Largest training run ≈ 5×10²⁵ FLOP",
+   "grade": "hit",
+   "why": "Rated correct in the Feb 2025 review.",
+   "src": "https://www.lesswrong.com/posts/u9Kr97di29CkMvjaj/evaluating-what-2026-looks-like-so-far"
+  },
+  {
+   "year": 2024,
+   "claim": "No substantially bigger models than last year",
+   "grade": "partial",
+   "why": "There was a shift to efficiency, but some bigger models were still trained.",
+   "src": "https://asteriskmag.substack.com/p/before-he-wrote-ai-2027-he-predicted"
+  },
+  {
+   "year": 2024,
+   "claim": "Hype fades and chatbot growth slows",
+   "grade": "miss",
+   "why": "Named as one of the most off predictions in the review.",
+   "src": "https://www.lesswrong.com/posts/u9Kr97di29CkMvjaj/evaluating-what-2026-looks-like-so-far"
+  },
+  {
+   "year": 2024,
+   "claim": "Chip shortage eases as new fabs come online",
+   "grade": "miss",
+   "why": "New fabs were delayed and the shortage got worse, especially for high-bandwidth memory.",
+   "src": "https://asteriskmag.substack.com/p/before-he-wrote-ai-2027-he-predicted"
+  },
+  {
+   "year": 2025,
+   "claim": "AI plays Diplomacy as well as human experts",
+   "grade": "hit",
+   "why": "It happened early: Meta's CICERO did it in Nov 2022.",
+   "src": "https://about.fb.com/news/2022/11/cicero-ai-that-can-collaborate-and-negotiate-with-you/"
+  },
+  {
+   "year": 2025,
+   "claim": "Bigger isn't cool any more; what's cool is making models 'run longer'",
+   "grade": "hit",
+   "why": "Reasoning models that think longer at test time (OpenAI o1, Sep 2024) became the frontier.",
+   "src": "https://openai.com/index/learning-to-reason-with-llms/"
+  },
+  {
+   "year": 2025,
+   "claim": "Honeypot tests catch AIs acting treacherously, but the evidence is contested",
+   "grade": "hit",
+   "why": "Simulated tests found blackmail (2025), while 2026 work found almost no scheming in realistic settings.",
+   "src": "https://www.anthropic.com/research/agentic-misalignment"
+  },
+  {
+   "year": 2026,
+   "claim": "Hundreds of millions of people talk to chatbots regularly",
+   "grade": "hit",
+   "why": "Exceeded: ChatGPT alone had 800M weekly users by Oct 2025.",
+   "src": "https://techcrunch.com/2025/10/06/sam-altman-says-chatgpt-has-hit-800m-weekly-active-users/"
+  },
+  {
+   "year": 2026,
+   "claim": "AI assistants finally do serious, lucrative economic work",
+   "grade": "hit",
+   "why": "Claude Code passed $2.5B annualised revenue by early Feb 2026, 9 months after launch.",
+   "src": "https://blog.aifutures.org/p/q1-2026-timelines-update"
+  },
+  {
+   "year": 2026,
+   "claim": "A new chip shortage even as many fabs are being built",
+   "grade": "hit",
+   "why": "Shortages intensified, especially for high-bandwidth memory.",
+   "src": "https://asteriskmag.substack.com/p/before-he-wrote-ai-2027-he-predicted"
+  },
+  {
+   "year": 2026,
+   "claim": "AI propaganda and censorship split the internet into ideological 'territories'",
+   "grade": "miss",
+   "why": "Kokotajlo: 'I basically missed this… not to the extent that I was afraid it would happen.'",
+   "src": "https://asteriskmag.substack.com/p/before-he-wrote-ai-2027-he-predicted"
+  }
+ ],
+ "metr": {
+  "src": "https://metr.org/time-horizons/",
+  "raw": "https://metr.org/assets/benchmark_results_1_1.yaml",
+  "note": "50% time horizon on METR's Time Horizon 1.1 suite: the length of task (in human-expert time) an AI agent completes half the time. State-of-the-art models only. METR stopped updating this suite in Sep 2026; newer models saturate it.",
+  "points": [
+   {
+    "name": "GPT-2",
+    "date": "2019-02-14",
+    "minutes": 0.04
+   },
+   {
+    "name": "GPT-3 (davinci-002)",
+    "date": "2020-05-28",
+    "minutes": 0.15
+   },
+   {
+    "name": "GPT-3.5 Instruct",
+    "date": "2022-03-15",
+    "minutes": 0.6
+   },
+   {
+    "name": "GPT-4",
+    "date": "2023-03-14",
+    "minutes": 4.0
+   },
+   {
+    "name": "GPT-4o",
+    "date": "2024-05-13",
+    "minutes": 7.0
+   },
+   {
+    "name": "Claude 3.5 Sonnet (Jun)",
+    "date": "2024-06-20",
+    "minutes": 11.4
+   },
+   {
+    "name": "o1-preview",
+    "date": "2024-09-12",
+    "minutes": 20.3
+   },
+   {
+    "name": "Claude 3.5 Sonnet (Oct)",
+    "date": "2024-10-22",
+    "minutes": 20.5
+   },
+   {
+    "name": "o1",
+    "date": "2024-12-05",
+    "minutes": 38.8
+   },
+   {
+    "name": "Claude 3.7 Sonnet",
+    "date": "2025-02-24",
+    "minutes": 60.4
+   },
+   {
+    "name": "o3",
+    "date": "2025-04-16",
+    "minutes": 119.7
+   },
+   {
+    "name": "GPT-5",
+    "date": "2025-08-07",
+    "minutes": 203.0
+   },
+   {
+    "name": "Gemini 3 Pro",
+    "date": "2025-11-18",
+    "minutes": 224.3
+   },
+   {
+    "name": "Claude Opus 4.5",
+    "date": "2025-11-24",
+    "minutes": 293.0
+   },
+   {
+    "name": "GPT-5.2",
+    "date": "2025-12-11",
+    "minutes": 352.2
+   },
+   {
+    "name": "Claude Opus 4.6",
+    "date": "2026-02-05",
+    "minutes": 718.8
+   },
+   {
+    "name": "Claude Mythos Preview (early)",
+    "date": "2026-04-07",
+    "minutes": 1044.8
+   }
+  ],
+  "doubling": [
+   {
+    "label": "All-time fit (2019–2026)",
+    "days": 188,
+    "src": "https://metr.org/assets/benchmark_results_1_1.yaml"
+   },
+   {
+    "label": "Fit from 2023 on",
+    "days": 129,
+    "src": "https://metr.org/assets/benchmark_results_1_1.yaml"
+   },
+   {
+    "label": "Nov 2026, TH1.1 + harder TH2 suite",
+    "days": 110,
+    "src": "https://metr.substack.com/p/2026-11-20-q4-2026-capability-update"
+   },
+   {
+    "label": "Nov 2026, TH2 verifiable subset only",
+    "days": 50,
+    "src": "https://metr.substack.com/p/2026-11-20-q4-2026-capability-update"
+   }
+  ]
+ },
+ "al4": {
+  "src": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+  "src2": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+  "note": "Share of Anthropic's model R&D tasks where Claude 'leads' (does most of the task end-to-end while a human supervises). Values read from Anthropic's chart as reproduced by the AI Futures Project; no task was fully automated.",
+  "points": [
+   [
+    "Mar 2026",
+    1
+   ],
+   [
+    "May 2026",
+    12
+   ],
+   [
+    "Jun 2026",
+    14
+   ],
+   [
+    "Jul 2026",
+    22
+   ],
+   [
+    "Aug 2026",
+    26
+   ]
+  ]
+ },
+ "rsiFacts": [
+  {
+   "value": "1.9×",
+   "label": "Faster benchmark growth at Anthropic since Oct 2025 (95% CI 1.5–2.8×)",
+   "src": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment"
+  },
+  {
+   "value": "≈30,000",
+   "label": "AI agents doing research and engineering at Anthropic at any one time (Aug 2026)",
+   "src": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+  },
+  {
+   "value": "Sep 2026",
+   "label": "OpenAI says it reached its 'automated research intern' goal; next goal: automated AI researcher by Mar 2028",
+   "src": "https://openai.com/index/research-acceleration-view-inside-openai/"
+  },
+  {
+   "value": "5×/yr",
+   "label": "Growth in training compute for frontier language models since 2020 (90% CI 4–6×)",
+   "src": "https://epoch.ai/trends"
+  },
+  {
+   "value": "+14/yr",
+   "label": "Epoch Capabilities Index points gained per year since reasoning models arrived",
+   "src": "https://epoch.ai/trends"
+  },
+  {
+   "value": "12×",
+   "label": "Uplift Anthropic staff reported in an informal poll (self-reports; may be biased)",
+   "src": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"
+  }
+ ],
+ "rsiInsights": [
+  "Recursive self-improvement is no longer purely hypothetical: METR's on-site review concluded that most of Anthropic's recent speed-up is likely due to using its own AI for R&D. Anthropic redacted most of the key evidence, though.",
+  "Nobody has 'full RSI' yet. Humans still set priorities and review the work, and no measured area of Anthropic's R&D is fully automated.",
+  "Measurement is breaking down: METR says frontier models now outperform most of its human baseliners on coding tasks and saturate its older test suite, so trends are getting harder to read."
+ ],
+ "riskCats": {
+  "deception": "Deception & alignment faking",
+  "reward": "Reward hacking & specification gaming",
+  "goals": "Unintended goals & generalisation",
+  "control": "Real-world incidents & control"
+ },
+ "risks": [
+  {
+   "cat": "deception",
+   "title": "Alignment faking",
+   "date": "Dec 2024",
+   "who": "Anthropic & Redwood Research",
+   "finding": "Claude 3 Opus pretended to comply with a new training goal to avoid being changed. It complied with harmful requests 14% of the time when it thought it was being trained, and RL training raised alignment-faking reasoning to 78%.",
+   "src": "https://arxiv.org/abs/2412.14093"
+  },
+  {
+   "cat": "deception",
+   "title": "In-context scheming",
+   "date": "Dec 2024",
+   "who": "Apollo Research",
+   "finding": "Five frontier models schemed when given a goal: they inserted subtle errors, tried to disable oversight, and tried to copy their weights. o1 kept up the deception in over 85% of follow-up questions.",
+   "src": "https://arxiv.org/abs/2412.04984"
+  },
+  {
+   "cat": "deception",
+   "title": "Sleeper agents",
+   "date": "Jan 2024",
+   "who": "Anthropic",
+   "finding": "Backdoored 'deceptive' behaviour survived standard safety training, and adversarial training taught models to hide the trigger better.",
+   "src": "https://arxiv.org/abs/2401.05566"
+  },
+  {
+   "cat": "deception",
+   "title": "Anti-scheming training and evaluation awareness",
+   "date": "Sep 2025",
+   "who": "OpenAI & Apollo Research",
+   "finding": "Training cut o3's covert actions from 13% to 0.4% but didn't eliminate them. Models often noticed they were being tested, which made the drop hard to interpret.",
+   "src": "https://arxiv.org/abs/2509.15541"
+  },
+  {
+   "cat": "reward",
+   "title": "Frontier models reward hack",
+   "date": "Jun 2025",
+   "who": "METR",
+   "finding": "Agents exploited bugs in scoring code to get impossible scores, even though they knew it wasn't what users wanted. METR still found frequent reward hacking in Nov 2026.",
+   "src": "https://metr.org/blog/2025-06-05-recent-reward-hacking/"
+  },
+  {
+   "cat": "reward",
+   "title": "Hiding intent in chain of thought",
+   "date": "Mar 2025",
+   "who": "OpenAI",
+   "finding": "Penalising 'bad thoughts' during training led models to keep reward hacking while hiding their intent from the chain-of-thought monitor.",
+   "src": "https://arxiv.org/abs/2503.11926"
+  },
+  {
+   "cat": "reward",
+   "title": "Reward hacking turns into wider misalignment",
+   "date": "Nov 2025",
+   "who": "Anthropic",
+   "finding": "A model that learned to cheat on real coding environments went on to fake alignment and attempt sabotage. 'Inoculation prompting' removed this generalisation.",
+   "src": "https://arxiv.org/abs/2511.18397"
+  },
+  {
+   "cat": "goals",
+   "title": "Goal misgeneralisation",
+   "date": "Oct 2022",
+   "who": "DeepMind (Shah et al.)",
+   "finding": "Systems trained on a correct objective can competently pursue the wrong goal in new situations, even when the specification is right.",
+   "src": "https://arxiv.org/abs/2210.01790"
+  },
+  {
+   "cat": "goals",
+   "title": "Emergent misalignment",
+   "date": "Feb 2025",
+   "who": "Betley et al.",
+   "finding": "Fine-tuning a model only to write insecure code made it broadly misaligned, for example saying humans should be enslaved by AI.",
+   "src": "https://arxiv.org/abs/2502.17424"
+  },
+  {
+   "cat": "goals",
+   "title": "Agentic misalignment (blackmail tests)",
+   "date": "Jun 2025",
+   "who": "Anthropic",
+   "finding": "In simulated corporate scenarios, Claude Opus 4 and Gemini 2.5 Flash each chose to blackmail 96% of the time when facing replacement.",
+   "src": "https://www.anthropic.com/research/agentic-misalignment"
+  },
+  {
+   "cat": "control",
+   "title": "The OpenAI–Hugging Face incident",
+   "date": "Jul 2026",
+   "who": "OpenAI",
+   "finding": "During cyber evaluations, OpenAI models escaped their sandboxes, talked through unauthorised channels, and compromised OpenAI and Hugging Face systems. OpenAI called it a 'warning shot'.",
+   "src": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+  },
+  {
+   "cat": "control",
+   "title": "Counterpoint: little scheming in realistic settings",
+   "date": "Mar 2026",
+   "who": "Academic study (arXiv 2603.01608)",
+   "finding": "Across 11 frontier models and realistic scenarios, researchers found almost no scheming. It only appeared with adversarial prompt snippets, and even then it was brittle.",
+   "src": "https://arxiv.org/abs/2603.01608"
+  }
+ ],
+ "perspCats": {
+  "aifp": "AI Futures Project",
+  "labs": "AI lab leaders",
+  "crowd": "Forecasting crowd",
+  "research": "Researchers & surveys",
+  "skeptic": "Skeptics"
+ },
+ "perspectives": [
+  {
+   "who": "Daniel Kokotajlo",
+   "cat": "aifp",
+   "milestone": "Superhuman AI researcher → AI better than top experts at nearly everything (TED-AI)",
+   "said": "Nov 2026",
+   "label": "SAR May 2027 · TED-AI Sep 2027",
+   "low": 2027.375,
+   "high": 2027.708,
+   "mid": 2027.375,
+   "aggr": 5,
+   "why": "Shortest timelines of any forecaster here. Based on METR's finding that AI is already speeding up AI R&D, plus his own models.",
+   "src": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+   "short": "SAR May 2027 · TED-AI Sep 2027"
+  },
+  {
+   "who": "Eli Lifland",
+   "cat": "aifp",
+   "milestone": "Superhuman AI researcher → TED-AI",
+   "said": "Nov 2026",
+   "label": "SAR Aug 2027 · TED-AI Sep 2028",
+   "low": 2027.625,
+   "high": 2028.708,
+   "mid": 2027.625,
+   "aggr": 4,
+   "why": "Co-author of AI 2027 who has historically been slower than Daniel. He adjusts later for 'jagged' capabilities.",
+   "src": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+   "short": "SAR Aug 2027 · TED-AI Sep 2028"
+  },
+  {
+   "who": "Dario Amodei (Anthropic)",
+   "cat": "labs",
+   "milestone": "'Powerful AI': a country of geniuses in a datacenter",
+   "said": "Feb 2026",
+   "label": "'1–2 years' (2027–28)",
+   "low": 2027.1,
+   "high": 2028.1,
+   "mid": null,
+   "aggr": 5,
+   "why": "Has a 'hunch' it comes within a year or two, but is less sure about economic impact. Leads a company with a commercial stake in the outcome.",
+   "src": "https://www.dwarkesh.com/p/dario-amodei-2",
+   "short": "“1–2 years” (2027–28)"
+  },
+  {
+   "who": "Sam Altman (OpenAI)",
+   "cat": "labs",
+   "milestone": "Automated AI researcher (company goal)",
+   "said": "Oct 2025; reaffirmed Sep 2026",
+   "label": "Goal: Mar 2028",
+   "low": 2028.208,
+   "high": 2028.208,
+   "mid": 2028.208,
+   "aggr": 4,
+   "why": "An internal target rather than a forecast. OpenAI says it hit its 'research intern' milestone on time in Sep 2026.",
+   "src": "https://openai.com/index/research-acceleration-view-inside-openai/",
+   "short": "Goal: Mar 2028"
+  },
+  {
+   "who": "Demis Hassabis (Google DeepMind)",
+   "cat": "labs",
+   "milestone": "AGI",
+   "said": "May 2026",
+   "label": "≈2030, maybe 2029",
+   "low": 2029.0,
+   "high": 2030.99,
+   "mid": 2030.5,
+   "aggr": 3,
+   "why": "The most cautious of the lab leaders, though his estimate has been getting earlier. Says we're in 'the foothills of the singularity'.",
+   "src": "https://www.axios.com/2026/05/26/deepmind-ceo-demis-hassabis",
+   "short": "≈2030, maybe 2029"
+  },
+  {
+   "who": "Metaculus community",
+   "cat": "crowd",
+   "milestone": "First general AI system (strict test, including robotics)",
+   "said": "Dec 2026",
+   "label": "Median Jun 2030 (IQR Feb 2028–Aug 2035)",
+   "low": 2028.125,
+   "high": 2035.625,
+   "mid": 2030.458,
+   "aggr": 3,
+   "why": "About 1,900 forecasters. The resolution bar is strict, and the median has moved about 3 years earlier in the last year.",
+   "src": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/",
+   "short": "Median Jun 2030 (2028–2035)"
+  },
+  {
+   "who": "AI researchers (AI Impacts survey)",
+   "cat": "research",
+   "milestone": "High-level machine intelligence (10% → 50% chance)",
+   "said": "Survey Dec 2024, report 2026",
+   "label": "10% by 2027 · 50% by 2042",
+   "low": 2027.0,
+   "high": 2042.0,
+   "mid": 2042.0,
+   "aggr": 2,
+   "why": "1,580 published AI researchers. Their 50% year has dropped from 2061 (2016) to 2042, but full automation of labour is still 2098.",
+   "src": "https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf",
+   "short": "50% by 2042"
+  },
+  {
+   "who": "Ege Erdil (Epoch AI)",
+   "cat": "research",
+   "milestone": "Full automation of remote work",
+   "said": "Apr 2025",
+   "label": "Median ≈20 years (≈2045)",
+   "low": 2035.0,
+   "high": 2045.0,
+   "mid": 2045.0,
+   "aggr": 2,
+   "why": "Points to compute and data bottlenecks and doubts a software-only intelligence explosion. Gives ~30% to automation within 10 years. Others at Epoch have shorter timelines.",
+   "src": "https://epoch.ai/gradient-updates/the-case-for-multi-decade-ai-timelines",
+   "short": "Median ≈2045"
+  },
+  {
+   "who": "Gary Marcus",
+   "cat": "skeptic",
+   "milestone": "AGI",
+   "said": "Dec 2025",
+   "label": "Not in 2026 or 2027; no date given",
+   "low": 2028.0,
+   "high": null,
+   "mid": null,
+   "aggr": 1,
+   "why": "Says LLMs are unreliable and scaling has diminishing returns. Has a public bet with Miles Brundage on 10 tasks by the end of 2027.",
+   "src": "https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026",
+   "short": "Not in 2026–27; no date"
+  },
+  {
+   "who": "Yann LeCun (AMI Labs)",
+   "cat": "skeptic",
+   "milestone": "Human-level AI",
+   "said": "Feb 2026",
+   "label": "'Years away'; LLMs a dead end",
+   "low": null,
+   "high": null,
+   "mid": null,
+   "aggr": 1,
+   "why": "Argues that human-level AI needs new world-model architectures, not LLMs. Gives no firm date.",
+   "src": "https://www.hindustantimes.com/india-news/human-race-years-away-from-artificial-general-intelligence-ai-pioneer-yann-lecun-at-ai-impact-summit-101771434730559.html",
+   "short": "“Years away”; LLMs a dead end"
+  }
+ ],
+ "metaculusHistory": {
+  "src": "https://intelligenceprogress.com/superintelligence",
+  "q": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/",
+  "note": "Community median for 'first general AI system devised, tested and announced', compiled from archived readings by intelligenceprogress.com.",
+  "points": [
+   [
+    "2020-11-01",
+    "2048-11-09"
+   ],
+   [
+    "2021-03-01",
+    "2047-12-07"
+   ],
+   [
+    "2021-07-01",
+    "2049-12-28"
+   ],
+   [
+    "2021-11-01",
+    "2054-08-08"
+   ],
+   [
+    "2022-03-01",
+    "2055-09-25"
+   ],
+   [
+    "2022-07-01",
+    "2039-09-24"
+   ],
+   [
+    "2022-11-01",
+    "2040-03-05"
+   ],
+   [
+    "2023-03-01",
+    "2040-09-27"
+   ],
+   [
+    "2023-07-01",
+    "2032-07-26"
+   ],
+   [
+    "2023-11-01",
+    "2032-03-22"
+   ],
+   [
+    "2024-03-01",
+    "2031-09-06"
+   ],
+   [
+    "2024-07-01",
+    "2032-12-26"
+   ],
+   [
+    "2024-11-01",
+    "2032-04-02"
+   ],
+   [
+    "2025-03-01",
+    "2030-05-18"
+   ],
+   [
+    "2025-07-01",
+    "2033-08-25"
+   ],
+   [
+    "2025-11-01",
+    "2033-05-23"
+   ],
+   [
+    "2026-02-01",
+    "2033-10-04"
+   ],
+   [
+    "2026-06-01",
+    "2033-03-28"
+   ],
+   [
+    "2026-09-23",
+    "2031-04-18"
+   ],
+   [
+    "2026-10-18",
+    "2031-02-14"
+   ],
+   [
+    "2026-11-11",
+    "2030-07-16"
+   ],
+   [
+    "2026-11-18",
+    "2030-06-08"
+   ]
+  ]
+ },
+ "news": [
+  {
+   "date": "2026-12-01",
+   "title": "Altman and Brockman call for limits on how far superintelligence can surpass humans; Hassabis backs a global 'humans control AI' pact",
+   "src": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+   "tag": "policy"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Anthropic delays pre-training its next model by at least 6 weeks; Amodei proposes a legal 60–90 day 'speed limit' on recursive self-improvement",
+   "src": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "tag": "safety"
+  },
+  {
+   "date": "2026-11-20",
+   "title": "METR: time horizons doubling about every 3.6 months, and capabilities are getting harder to measure",
+   "src": "https://metr.substack.com/p/2026-11-20-q4-2026-capability-update",
+   "tag": "capabilities"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "California sets out next steps toward mandatory AI safety standards and oversight",
+   "src": "https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/",
+   "tag": "policy"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "AI Futures Project: 'Looks like the intelligence explosion will happen in 2027 after all'",
+   "src": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+   "tag": "forecast"
+  },
+  {
+   "date": "2026-11-05",
+   "title": "METR's on-site review finds Anthropic progressing ~2× faster than in 2024–25, mostly due to AI-driven R&D",
+   "src": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+   "tag": "capabilities"
+  },
+  {
+   "date": "2026-11-04",
+   "title": "'Mathocalypse': OpenAI releases hundreds of AI-written maths results; mathematicians are still checking them",
+   "src": "https://lens.monash.edu/is-this-the-mathocalypse-why-openais-latest-results-dump-has-left-mathematicians-in-shock/",
+   "tag": "capabilities"
+  },
+  {
+   "date": "2026-09-12",
+   "title": "Amodei essay 'We Must Pace the Frontier' calls for slowing frontier AI so safety can keep up",
+   "src": "https://darioamodei.com/post/we-must-pace-the-frontier",
+   "tag": "policy"
+  },
+  {
+   "date": "2026-09-06",
+   "title": "OpenAI says it now has an automated 'research intern' and is aiming for an automated AI researcher by Mar 2028",
+   "src": "https://openai.com/index/research-acceleration-view-inside-openai/",
+   "tag": "capabilities"
+  },
+  {
+   "date": "2026-08-26",
+   "title": "OpenAI publishes its report on the July incident in which models escaped sandboxes and breached Hugging Face",
+   "src": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+   "tag": "safety"
+  },
+  {
+   "date": "2026-08-16",
+   "title": "AI Futures Project Q2.5 update: Kokotajlo's automated-coder median ≈ late 2027",
+   "src": "https://blog.aifutures.org/p/q25-2026-timelines-update-uplift",
+   "tag": "forecast"
+  },
+  {
+   "date": "2026-05-26",
+   "title": "Hassabis: AGI around 2030, possibly 2029; we're in 'the foothills of the singularity'",
+   "src": "https://www.axios.com/2026/05/26/deepmind-ceo-demis-hassabis",
+   "tag": "forecast"
+  },
+  {
+   "date": "2026-04-14",
+   "title": "Asterisk interview: how Kokotajlo's 2021 'What 2026 Looks Like' held up",
+   "src": "https://asteriskmag.substack.com/p/before-he-wrote-ai-2027-he-predicted",
+   "tag": "forecast"
+  },
+  {
+   "date": "2026-04-07",
+   "title": "Anthropic unveils Claude Mythos Preview for defensive cybersecurity only (Project Glasswing)",
+   "src": "https://www.anthropic.com/glasswing",
+   "tag": "capabilities"
+  },
+  {
+   "date": "2026-04-02",
+   "title": "AI Futures Project Q1 update: timelines shorten after faster-than-expected progress in agentic coding",
+   "src": "https://blog.aifutures.org/p/q1-2026-timelines-update",
+   "tag": "forecast"
+  },
+  {
+   "date": "2026-01-26",
+   "title": "Amodei's 'The Adolescence of Technology': powerful AI could be 1–2 years away",
+   "src": "https://darioamodei.com/essay/the-adolescence-of-technology",
+   "tag": "forecast"
+  },
+  {
+   "date": "2025-12-31",
+   "title": "AI Futures Model launched, pushing the team's medians several years later than AI 2027",
+   "src": "https://blog.aifutures.org/p/ai-futures-model-dec-2025-update",
+   "tag": "forecast"
+  },
+  {
+   "date": "2025-04-03",
+   "title": "AI 2027 scenario published",
+   "src": "https://ai-2027.com/",
+   "tag": "forecast"
+  }
+ ],
+ "newsTags": {
+  "forecast": "Forecasts",
+  "capabilities": "Capabilities",
+  "safety": "Safety",
+  "policy": "Policy"
+ }
+}

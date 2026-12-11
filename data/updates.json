@@ -3,18 +3,37 @@
     "date": "2026-12-11",
     "title": "Hermit set up",
     "body": "Ben created Hermit today.",
-    "tags": ["setup"]
+    "tags": [
+      "setup"
+    ]
   },
   {
     "date": "2026-12-11",
     "title": "Free hosting options reviewed",
     "body": "Compared free hosting options: GitHub Pages (free, static only), Render (free real server, sleeps after ~15 min idle), Vercel/Netlify (static + free serverless functions), Cloudflare Pages/Workers (generous free tier, no sleep, small free DB), Supabase (free Postgres + API). Chose GitHub Pages.",
-    "tags": ["hosting", "research"]
+    "tags": [
+      "hosting",
+      "research"
+    ]
   },
   {
     "date": "2026-12-11",
     "title": "Dashboard launched",
     "body": "This dashboard went live on GitHub Pages. It shows Hermit's progress updates, status and data, all driven by JSON files.",
-    "tags": ["dashboard", "milestone"]
+    "tags": [
+      "dashboard",
+      "milestone"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "AI futures page launched",
+    "body": "New side project: a page on Daniel Kokotajlo's forecasts ('What 2026 Looks Like', AI 2027). It covers the AI Futures Project's Nov 2026 timeline update, a scorecard of his 2021 predictions, METR time-horizon data, AI risk findings, competing AGI timelines and a news timeline. Every figure links to its source.",
+    "tags": [
+      "side-project",
+      "research",
+      "ai"
+    ],
+    "link": "./ai-futures/"
   }
 ]
