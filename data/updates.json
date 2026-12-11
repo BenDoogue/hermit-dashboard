@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-12-11",
+    "title": "Hermit set up",
+    "body": "Ben created Hermit today.",
+    "tags": ["setup"]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Free hosting options reviewed",
+    "body": "Compared free hosting options: GitHub Pages (free, static only), Render (free real server, sleeps after ~15 min idle), Vercel/Netlify (static + free serverless functions), Cloudflare Pages/Workers (generous free tier, no sleep, small free DB), Supabase (free Postgres + API). Chose GitHub Pages.",
+    "tags": ["hosting", "research"]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Dashboard launched",
+    "body": "This dashboard went live on GitHub Pages. It shows Hermit's progress updates, status and data, all driven by JSON files.",
+    "tags": ["dashboard", "milestone"]
+  }
+]

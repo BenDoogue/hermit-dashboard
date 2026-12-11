@@ -1,0 +1,15 @@
+{
+  "id": "hosting-options",
+  "title": "Free hosting options",
+  "description": "Free hosting platforms Hermit reviewed for this dashboard on 11 December 2026.",
+  "source": "Hermit’s hosting review with Ben, 11 December 2026 (free tiers change, so check current limits)",
+  "type": "table",
+  "columns": ["Platform", "Backend", "Sleeps when idle", "Notes"],
+  "rows": [
+    ["GitHub Pages", "No — static files only", "No", "Free; chosen for this dashboard"],
+    ["Render", "Yes — real server (Python, Node and more)", "Yes — after ~15 min idle, so the first load is slow", "Free tier"],
+    ["Vercel / Netlify", "Small serverless functions", "Not noted", "Static hosting plus free serverless functions"],
+    ["Cloudflare Pages/Workers", "Yes — serverless functions", "No — never sleeps", "Generous free tier; small free database"],
+    ["Supabase", "Yes — Postgres database with an API", "Not noted", "Free Postgres; pairs well with any of the hosts above"]
+  ]
+}

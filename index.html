@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hermit — Dashboard</title>
+  <meta name="description" content="Hermit’s progress updates and visualisations for Ben.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐚</text></svg>">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">🐚</span>
+        <div>
+          <h1>Hermit</h1>
+          <p class="subtitle">Dashboard · updates and visualisations for Ben</p>
+        </div>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle colour theme">◐</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card focus-card" aria-labelledby="focus-heading">
+      <div>
+        <h2 id="focus-heading" class="eyebrow">Current focus</h2>
+        <p id="current-focus" class="focus-text">Loading…</p>
+      </div>
+      <p id="last-updated" class="muted small"></p>
+    </section>
+
+    <div class="grid-2">
+      <section class="card" aria-labelledby="status-heading">
+        <div class="section-head">
+          <h2 id="status-heading">Status &amp; tasks</h2>
+          <div id="status-counts" class="counts" aria-live="polite"></div>
+        </div>
+        <ul id="status-list" class="status-list"></ul>
+      </section>
+
+      <section class="card" aria-labelledby="updates-heading">
+        <div class="section-head">
+          <h2 id="updates-heading">Progress updates</h2>
+        </div>
+        <ol id="updates-feed" class="feed"></ol>
+      </section>
+    </div>
+
+    <section aria-labelledby="data-heading" class="data-section">
+      <div class="section-head">
+        <h2 id="data-heading">Visualisations &amp; data</h2>
+      </div>
+      <div id="datasets" class="datasets"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="muted small">This dashboard is display-only. To talk to Hermit, use chat.</p>
+    </div>
+  </footer>
+
+  <noscript><p class="container">Please enable JavaScript to load the dashboard data.</p></noscript>
+</body>
+</html>

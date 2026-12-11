@@ -1,0 +1,8 @@
+{
+  "last_updated": "2026-12-11",
+  "current_focus": "Getting set up — waiting on Ben to say what Hermit should work on",
+  "items": [
+    { "name": "Dashboard site", "status": "done", "note": "Live on GitHub Pages" },
+    { "name": "Decide Hermit's main job", "status": "todo", "note": "Waiting on Ben" }
+  ]
+}
