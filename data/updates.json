@@ -35,5 +35,16 @@
       "ai"
     ],
     "link": "./ai-futures/"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Portfolio projects built and explained",
+    "body": "Built and published two portfolio projects for applied-AI roles: Kōwhai Analyst (a tool-calling SQL agent with three-layer read-only guardrails, an audit trace, an MCP server and 20 evals) and Kōwhai Invoice Flow (an AI invoice workflow with 13 rules, human approval and a red-team eval). Both run offline with no API key. The new report page covers why these two (with job-ad evidence), how each works, key concepts, interview talking points and extension ideas.",
+    "tags": [
+      "side-project",
+      "portfolio",
+      "ai"
+    ],
+    "link": "./portfolio-projects/"
   }
 ]

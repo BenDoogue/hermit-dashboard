@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11",
-  "current_focus": "AI futures side project is live. Waiting on Ben for feedback and the next task",
+  "last_updated": "2026-12-12",
+  "current_focus": "Portfolio projects are published with a learning report. Waiting on Ben for feedback and the next task",
   "items": [
     {
       "name": "Dashboard site",
@@ -11,6 +11,11 @@
       "name": "AI futures side project",
       "status": "done",
       "note": "Live at ./ai-futures/: predictions, scorecard, RSI progress, risks, perspectives, news"
+    },
+    {
+      "name": "Portfolio projects and report",
+      "status": "done",
+      "note": "sql-analyst-agent and invoice-flow are on GitHub (CI green). Report live at ./portfolio-projects/. Tested offline only; add an API key to try live mode"
     },
     {
       "name": "Decide Hermit's main job",
